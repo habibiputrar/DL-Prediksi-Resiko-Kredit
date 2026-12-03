@@ -1,6 +1,6 @@
 # Dataset Risiko Kredit
 
-Sampel 5.000 baris dari [Credit Risk Dataset](https://www.kaggle.com/datasets/laotse/credit-risk-dataset) oleh laotse di Kaggle. [Dokumentasi Intel](https://github.com/intel-samples/loan-default-risk-prediction#dataset) menyebut data ini sebagai pinjaman simulasi. Mata uang tidak dipastikan; nominal asli dipertahankan.
+Sampel 5.000 baris dari [Credit Risk Dataset](https://www.kaggle.com/datasets/laotse/credit-risk-dataset) oleh laotse di Kaggle. [Dokumentasi Intel](https://github.com/intel-samples/loan-default-risk-prediction#dataset) menyebut data ini sebagai pinjaman simulasi. Mata uang belum dipastikan. Nominal asli tetap digunakan.
 
 ## Berkas
 
@@ -21,10 +21,10 @@ Sebelas fitur: `person_age`, `person_income`, `person_home_ownership`, `person_e
 
 ## Penyiapan
 
-Data asli berisi 32.581 baris. Sebanyak 165 baris duplikat identik dihapus, menyisakan 32.416 baris. Lima nilai usia di luar 18–100 tahun dan dua nilai masa kerja yang melebihi usia ditandai missing. Batas usia merupakan aturan plausibilitas eksperimen, bukan ketentuan pemberian kredit. Tidak ditemukan konflik target pada fitur identik.
+Dari 32.581 baris asli, 165 duplikat identik dihapus sehingga tersisa 32.416 baris. Lima nilai usia di luar 18–100 tahun dan dua nilai masa kerja yang melebihi usia ditandai sebagai nilai kosong. Batas usia menandai nilai tidak wajar dalam eksperimen, bukan syarat kredit. Tidak ditemukan baris dengan fitur identik tetapi target berbeda.
 
-Sampel diambil secara stratified berdasarkan `loan_status` menggunakan `train_test_split`, `train_size=5000`, dan `random_state=42` (scikit-learn 1.6.1). Tidak ada baris fitur duplikat dalam sampel. Data belum diimputasi, di-encode, atau distandardisasi. Missing values tetap disimpan agar imputasi bisa dilatih hanya dari train.
+Sampel diambil secara stratified berdasarkan `loan_status` untuk menjaga proporsi kelas, menggunakan `train_test_split`, `train_size=5000`, dan `random_state=42` (scikit-learn 1.6.1). Tidak ada baris dengan fitur identik.
 
-Pembagian pada notebook: train 3.500, validation 750, dan test 750 baris secara stratified. CSV ini memuat seluruh sampel sebelum pembagian. `loan_status` tidak boleh dimasukkan sebagai fitur. Penggunaan `loan_grade` dan `loan_int_rate` mengasumsikan keduanya sudah tersedia saat prediksi.
+CSV memuat sampel sebelum dibagi secara stratified di notebook: train 3.500, validation 750, dan test 750 baris. Encoding dan standardisasi belum diterapkan. Nilai kosong dibiarkan terlebih dahulu, lalu diisi di notebook menggunakan statistik dari data latih saja. `loan_status` tidak dimasukkan sebagai fitur. `loan_grade` dan `loan_int_rate` diasumsikan tersedia saat prediksi.
 
 Dataset digunakan untuk pembelajaran, bukan keputusan kredit nyata.
