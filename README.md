@@ -2,8 +2,7 @@
 
 Tugas besar individu Praktikum Deep Learning  
 Nama: Habibi Putra Rizqullah  
-NIM: 2411531001  
-Program studi: S1 Informatika, Universitas Andalas
+NIM: 2411531001
 
 Pada tugas ini, saya menggunakan Deep Neural Network (DNN) untuk memprediksi gagal bayar kredit. Model dengan Dropout dan L2 dibandingkan dengan DNN dasar dan XGBoost pada pembagian data yang sama.
 
