@@ -1,0 +1,25 @@
+{
+  "preparation_record": {
+    "raw_shape": [
+      32581,
+      12
+    ],
+    "exact_duplicates_removed": 165,
+    "invalid_to_missing": {
+      "person_age": 5,
+      "person_emp_length": 2,
+      "cb_person_cred_hist_length": 0,
+      "person_income": 0,
+      "loan_amnt": 0,
+      "loan_int_rate": 0,
+      "loan_percent_income": 0
+    },
+    "conflicting_rows_removed": 0,
+    "clean_rows": 32416,
+    "sampling": "stratified by loan_status after deduplication and deterministic cleaning",
+    "random_state": 42
+  },
+  "loaded_rows": 5000,
+  "duplicate_features_in_sample": 0,
+  "resampling_applied": false
+}

@@ -1,0 +1,12 @@
+{
+  "sample_rows": 5000,
+  "split_sizes": [
+    3500,
+    750,
+    750
+  ],
+  "cross_subset_duplicate_features": false,
+  "reload_prediction_checks": "passed",
+  "target_in_features": false,
+  "test_tuning": false
+}
